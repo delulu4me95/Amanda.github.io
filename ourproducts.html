@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marble Shop Products</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="cart.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>💖 Marble Shop 🎄</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="ourproducts.html">Our Products</a>
+    <a href="order.html">Order</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="about-shop">
+  <h2>About Marble 💖</h2>
+  <p>Marble is a small business created by Amanda Nwobodo. ✨</p>
+  <p>We make cute stickers, sticker packs, coloring books, and fun extras for everyone to enjoy! 🎨💌</p>
+</section>
+
+<section class="products-section">
+  <h2>Regular Stickers</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      <img src="images/panda.png" alt="Panda Sticker">
+      <h3>Panda Sticker</h3>
+      <p><span class="original-price">$2.50</span> $2.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Panda Sticker', 2)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/hello-kitty.png" alt="Hello Kitty Sticker">
+      <h3>Hello Kitty Sticker</h3>
+      <p><span class="original-price">$2.50</span> $2.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Hello Kitty Sticker', 2)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/kuromi.png" alt="Kuromi Sticker">
+      <h3>Kuromi Sticker</h3>
+      <p><span class="original-price">$2.50</span> $2.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Kuromi Sticker', 2)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/cinnamoroll.png" alt="Cinnamoroll Sticker">
+      <h3>Cinnamoroll Sticker</h3>
+      <p><span class="original-price">$2.50</span> $2.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Cinnamoroll Sticker', 2)">Add to Cart</button>
+    </div>
+    <!-- Extra Stickers -->
+    <div class="product-card">
+      <img src="images/extra-sticker1.png" alt="Cute Cat Sticker">
+      <h3>Cute Cat Sticker</h3>
+      <p><span class="original-price">$2.50</span> $2.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Cute Cat Sticker', 2)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/extra-sticker2.png" alt="Rainbow Sticker">
+      <h3>Rainbow Sticker</h3>
+      <p><span class="original-price">$2.50</span> $2.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Rainbow Sticker', 2)">Add to Cart</button>
+    </div>
+  </div>
+
+  <h2>Sticker Packs</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      <img src="images/mystery-pack.png" alt="Mystery Pack">
+      <h3>Mystery Pack</h3>
+      <p><span class="original-price">$12.00</span> $10.50</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Mystery Pack', 10.5)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/animal-pack.png" alt="Animal Pack">
+      <h3>Animal Pack (5 stickers)</h3>
+      <p><span class="original-price">$10.00</span> $9.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Animal Pack', 9)">Add to Cart</button>
+    </div>
+    <!-- Extra Pack -->
+    <div class="product-card">
+      <img src="images/fun-pack.png" alt="Fun Pack">
+      <h3>Fun Pack (5 stickers)</h3>
+      <p><span class="original-price">$10.00</span> $9.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Fun Pack', 9)">Add to Cart</button>
+    </div>
+  </div>
+
+  <h2>Giant Stickers & Giant Mystery Pack</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      <img src="images/giant-panda.png" alt="Giant Panda Sticker">
+      <h3>Giant Panda Sticker</h3>
+      <p><span class="original-price">$7.00</span> $6.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Giant Panda Sticker', 6)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/giant-mystery.png" alt="Giant Mystery Pack">
+      <h3>Giant Mystery Pack</h3>
+      <p><span class="original-price">$15.00</span> $13.50</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Giant Mystery Pack', 13.5)">Add to Cart</button>
+    </div>
+  </div>
+
+  <h2>Christmas Stickers 🎄</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      <img src="images/santa-panda.png" alt="Santa Panda Sticker">
+      <h3>Santa Panda Sticker</h3>
+      <p>$2.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Santa Panda Sticker', 2)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/reindeer-puppy.png" alt="Reindeer Puppy Sticker">
+      <h3>Reindeer Puppy Sticker</h3>
+      <p>$2.00</p>
+      <span class="badge">🎄 Holiday Sale!</span>
+      <button onclick="addToCart('Reindeer Puppy Sticker', 2)">Add to Cart</button>
+    </div>
+  </div>
+
+  <h2>Extras 🎁</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      <img src="images/slime.png" alt="Slime">
+      <h3>Colorful Slime</h3>
+      <p>$5.00</p>
+      <button onclick="addToCart('Colorful Slime', 5)">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <img src="images/bracelet.png" alt="Bracelet">
+      <h3>Cute Bracelet</h3>
+      <p>$3.50</p>
+      <button onclick="addToCart('Cute Bracelet', 3.5)">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<!-- Cart Popup -->
+<div id="cart-popup" class="cart-popup">
+  <div class="cart-header">
+    <h2>🎄 Your Cart 🎁</h2>
+    <span id="close-cart" onclick="toggleCart()">✖️</span>
+  </div>
+  <div id="cart-items-popup">
+    <p>No items in cart yet.</p>
+  </div>
+  <p>Total: $<span id="cart-total-popup">0.00</span></p>
+  <button onclick="checkout()">Checkout 🎄</button>
+</div>
+
+<button id="cart-button" onclick="toggleCart()">🛒 View Cart</button>
+
+<footer>
+  <p>📱 <a href="tel:+13063616057">306-361-6057</a></p>
+  <p>✉️ <a href="mailto:delulu4me95@gmail.com">delulu4me95@gmail.com</a></p>
+  <p>📍 Based in Canada 🇨🇦</p>
+  <p>© 2025 Marble 💖</p>
+</footer>
+
+</body>
+</html>
